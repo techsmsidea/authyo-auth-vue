@@ -1,0 +1,58 @@
+{
+  "name": "@authyo/auth-vue",
+  "version": "1.0.0",
+  "description": "Vue wrapper for the Authyo passwordless SDK.",
+  "license": "MIT",
+  "author": "Authyo",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0",
+    "@authyo/auth-js": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.6.3",
+    "vue": "^3.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/authyo/auth-vue"
+  },
+  "bugs": {
+    "url": "https://github.com/authyo/auth-vue/issues"
+  },
+  "homepage": "https://authyo.io/docs",
+  "keywords": [
+    "authyo",
+    "authentication",
+    "auth",
+    "passwordless",
+    "otp",
+    "webauthn",
+    "vue",
+    "vue3",
+    "identity",
+    "security",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=16"
+  }
+}
+
